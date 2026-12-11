@@ -8,6 +8,18 @@
   An Instagram-Inspired Social Media Platform
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-Frontend-blue?logo=react"/>
+  <img src="https://img.shields.io/badge/Node.js-Backend-green?logo=node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-Backend-black?logo=express"/>
+  <img src="https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/YUWA-Social_Platform-orange"/>
+  <img src="https://img.shields.io/badge/Status-In_Development-yellow"/>
+</p>
+
 ## 🚀 About Project
 
 Yuwa Platform is a social media web application where users can connect, share photos, like posts and interact with others.
@@ -27,6 +39,10 @@ Yuwa Platform is a social media web application where users can connect, share p
 - Like and Comment
 - Social Connections
 
+## 📸 Project Screenshots
+
+> Screenshots coming soon!
+> 
 ## 👨‍💻 Developer
 
 Rohit Kumar
